@@ -1,6 +1,14 @@
-:root{color-scheme:dark;background:#08111c;color:#d7e4ef;font:17px/1.65 system-ui,sans-serif}
-body{max-width:40rem;margin:auto;padding:clamp(22px,5vw,54px) 6vw}
-header,nav{display:flex;align-items:center;gap:14px}header{font-size:1.5rem;letter-spacing:-.04em;font-weight:720;color:white}
-img{border-radius:10px}nav{gap:24px;padding:18px 0;border-bottom:1px solid #264052}
-h1,h2,strong{color:#f4faff;line-height:1.18}h1{font-size:clamp(2rem,6vw,2.9rem);letter-spacing:-.04em}h2{margin-top:1.65em;font-size:1.3rem}
-a{color:#79deff;text-underline-offset:4px}a:hover{color:white}footer{margin-top:3rem;border-top:1px solid #264052;padding-top:1rem;color:#a8bece;font-size:.88rem}
+:root{color-scheme:dark;background:#08111c;color:#c0d2de;font:17px/1.65 system-ui,sans-serif}
+body{margin:auto;max-width:1100px;padding:0 6vw;background:radial-gradient(ellipse at 77% 19%,#173349,transparent 38%)}
+header,nav,.brand,section{display:flex;align-items:center;gap:1.3rem;flex-wrap:wrap}
+header,section{justify-content:space-between;padding:24px 0;border-bottom:1px solid #264052}
+.brand{font-weight:730;font-size:1.45rem;gap:10px;color:white;letter-spacing:-.04em}
+.brand img{border-radius:10px}nav a,.brand{text-decoration:none}
+a,em,small{color:#80ddff;font-style:normal}a:hover{text-decoration:underline}
+section{padding:54px 0;gap:36px}section div{flex:1 1 410px}
+.screen{max-width:min(275px,85%);height:auto;margin:auto 5%;border-radius:13%/6%;box-shadow:0 0 0 5px #263b4a,0 22px 58px #020812}
+h1,h2,strong{color:#f4faff;line-height:1.12}h1{font-size:clamp(2rem,5vw,3.7rem);letter-spacing:-.055em}section h1{margin:.35em 0}section p{max-width:29em;font-size:1.18rem}
+small{letter-spacing:.15em;font-weight:700}.cta{display:inline-block;padding:12px 20px;background:#80ddff;color:#08111c;text-decoration:none;border-radius:30px;font-weight:650}.note,footer{font-size:.87rem}
+article{max-width:40rem;margin:3rem auto 5rem}h2{margin-top:1.65em;font-size:1.4rem}
+footer{border-top:1px solid #264052;padding:2rem 0}footer nav{margin:12px 0}
+@media(max-width:800px){.screen{margin:auto}section{padding:34px 0}header{gap:12px}}
