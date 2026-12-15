@@ -12,3 +12,5 @@ small{letter-spacing:.15em;font-weight:700}.cta{display:inline-block;padding:12p
 article{max-width:40rem;margin:3rem auto 5rem}h2{margin-top:1.65em;font-size:1.4rem}
 footer{border-top:1px solid #264052;padding:2rem 0}footer nav{margin:12px 0}
 @media(max-width:800px){.screen{margin:auto}section{padding:34px 0}header{gap:12px}}
+
+details{padding:12px 0;border-block:1px solid #264052}summary{color:#80ddff;cursor:pointer;font-weight:600;padding:6px 0}
